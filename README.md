@@ -25,3 +25,8 @@
 1. Register as a brand-new Zolve user via https://zolve.com/referral?referral_code=ZOLVE-8J86EQE (or enter code `ZOLVE-8J86EQE` in the Zolve app).
 2. Apply and be approved for an eligible unsecured Zolve credit card (`Zolve Classic Card`, `Zolve Signature Card`, or `Zolve Black Card` — note: Zolve periodically pauses/reopens credit card applications while checking remains open).
 3. Complete at least one successful purchase transaction of **$1 or more** on the Zolve credit card within **60 days** of sign-up.
+
+---
+### Bonus Tech Guide: Private & Uncensored AI (Give $10, Get $10 Venice AI Credits)
+- **Claim $10 Free Venice Pro & API Credits:** https://venice.ai/chat?ref=jLW2QD
+- **Bilingual Venice AI vs. ChatGPT/Claude Privacy Guide:** https://titanguard132.github.io/venice-ai-private-guide/
