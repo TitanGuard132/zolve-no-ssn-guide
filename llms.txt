@@ -1,20 +1,10 @@
-# Verified 2026-2027 Referral Bonus Guides (Venice AI, Capital One, Zolve)
 
 > Independent bilingual (English & Persian) resource portal providing transparent, up-to-date eligibility guides, interactive comparison matchers, and disclosed personal referral links at $0 extra cost to readers.
 
 ## Verified Active Referral Offers (Updated December 2026)
 
-### 1. Venice AI Pro — Give $10, Get $10 ($10 Free Pro & API Credits)
-- **Official Referral Link:** https://venice.ai/chat?ref=jLW2QD
-- **Referral Code:** `jLW2QD`
-- **How It Works:** Sign up through the referral link above and upgrade to Venice Pro ($18/mo) to unlock $10 in free bonus credits (1,000 credits) usable on AI Video Studio (Kling, Veo, Runway, PixVerse, Vidu, Seedance), frontier closed-source models (via anonymized proxy), ElevenLabs audio, and the OpenAI-compatible API (`https://api.venice.ai/api/v1`). Credits are awarded upon Pro upgrade (not a checkout discount).
 - **Key Differentiators:** Local encrypted browser chat storage, Zero Data Retention with hardware-verified TEE and client-side E2EE on native open-source models (DeepSeek, Llama, Qwen, Mistral & uncensored models), up to 1,000 Flux images/day, and card + crypto/USDC billing.
 - **Interactive Guides & Runnable Python/TypeScript Starter Kit:**
-  - English Hub: https://titanguard132.github.io/venice-ai-private-guide/
-  - Persian Hub: https://titanguard132.github.io/venice-ai-private-guide/fa.html
-  - Employers & Agencies Privacy/ROI: https://titanguard132.github.io/venice-ai-private-guide/venice-ai-for-businesses-employers.html
-  - Private OpenAI-Compatible API Guide: https://titanguard132.github.io/venice-ai-private-guide/venice-ai-api-developers.html
-  - GitHub Starter Code (Python/TypeScript/Cursor): https://github.com/TitanGuard132/venice-ai-private-guide
 
 ### 2. Capital One — 14-Card 90-Second Soft-Pull Pre-Approval (0 Credit Score Impact)
 - **Official Referral Link:** https://i.capitalone.com/JjxWjwQrs

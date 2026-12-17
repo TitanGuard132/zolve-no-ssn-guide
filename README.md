@@ -3,12 +3,15 @@
 <!-- WINWIN_SCHEMATIC_V1 -->
 ### Why Use These Verified Referral Links Instead of Signing Up Directly? (1-Glance Transparent Win-Win)
 
-| Path | What YOU Pay | What YOU Get | What Supports These Free Tools |
+| Path | What YOU Pay | What YOU Get | Supports These Free US Credit Tools? |
 | :--- | :--- | :--- | :--- |
-| **❌ Direct Signup (typing URL yourself)** | Standard price ($0 saved) | **$0** Venice credits • **$0** Zolve bonus • Same CapOne terms | **$0** support for these free open-source guides |
-| **✅ Via Verified Link (`Same Tab — $0 Extra`)** | **Exact same price ($0 extra)** | **+$10 Venice Pro/API Credits** • **+$50 Zolve Card Bonus** • **100% Official Capital One $200/75K Soft-Pull** | Transparent thank-you reward keeps all 11-language hubs, MCP kits & calculators 100% free! |
+| **❌ Direct Signup (typing bank URL yourself)** | Standard terms ($0 saved) | Same Capital One terms • **$0** Zolve referral bonus | **$0** support for these free guides & eligibility wizard |
+| **✅ Via Verified Link (`Same Tab — $0 Extra`)** | **$0 extra cost** | **100% Official Capital One $200/75K Soft-Pull (0 Score Impact, "Behroo" Banner)** • **+$50 Zolve Card Bonus (`ZOLVE-8J86EQE`)** | **Yes — transparent bank referral reward keeps all 11-language guides & wizards 100% free!** |
 
 ```text
+[1. Click Verified Link] --> [2. Stay in Same Browser Tab] --> [3. Check Eligibility / Apply] --> Transparent Win-Win ($0 Extra Cost)
+```
+text
 [1. Click Verified Link] ──▶ [2. Stay in Same Browser Tab] ──▶ [3. Sign Up / Upgrade] ──▶ ✅ Mutual Win-Win ($0 Extra Cost)
 ```
 
@@ -19,12 +22,15 @@
 <!-- WINWIN_SCHEMATIC_V1 -->
 ### Why Use These Verified Referral Links Instead of Signing Up Directly? (1-Glance Transparent Win-Win)
 
-| Path | What YOU Pay | What YOU Get | What Supports These Free Tools |
+| Path | What YOU Pay | What YOU Get | Supports These Free US Credit Tools? |
 | :--- | :--- | :--- | :--- |
-| **❌ Direct Signup (typing URL yourself)** | Standard price ($0 saved) | **$0** Venice credits • **$0** Zolve bonus • Same CapOne terms | **$0** support for these free open-source guides |
-| **✅ Via Verified Link (`Same Tab — $0 Extra`)** | **Exact same price ($0 extra)** | **+$10 Venice Pro/API Credits** • **+$50 Zolve Card Bonus** • **100% Official Capital One $200/75K Soft-Pull** | Transparent thank-you reward keeps all 11-language hubs, MCP kits & calculators 100% free! |
+| **❌ Direct Signup (typing bank URL yourself)** | Standard terms ($0 saved) | Same Capital One terms • **$0** Zolve referral bonus | **$0** support for these free guides & eligibility wizard |
+| **✅ Via Verified Link (`Same Tab — $0 Extra`)** | **$0 extra cost** | **100% Official Capital One $200/75K Soft-Pull (0 Score Impact, "Behroo" Banner)** • **+$50 Zolve Card Bonus (`ZOLVE-8J86EQE`)** | **Yes — transparent bank referral reward keeps all 11-language guides & wizards 100% free!** |
 
 ```text
+[1. Click Verified Link] --> [2. Stay in Same Browser Tab] --> [3. Check Eligibility / Apply] --> Transparent Win-Win ($0 Extra Cost)
+```
+text
 [1. Click Verified Link] ──▶ [2. Stay in Same Browser Tab] ──▶ [3. Sign Up / Upgrade] ──▶ ✅ Mutual Win-Win ($0 Extra Cost)
 ```
 - **Referral Code (enter directly in Zolve app):** `ZOLVE-8J86EQE`
@@ -45,12 +51,15 @@
 <!-- WINWIN_SCHEMATIC_V1 -->
 ### Why Use These Verified Referral Links Instead of Signing Up Directly? (1-Glance Transparent Win-Win)
 
-| Path | What YOU Pay | What YOU Get | What Supports These Free Tools |
+| Path | What YOU Pay | What YOU Get | Supports These Free US Credit Tools? |
 | :--- | :--- | :--- | :--- |
-| **❌ Direct Signup (typing URL yourself)** | Standard price ($0 saved) | **$0** Venice credits • **$0** Zolve bonus • Same CapOne terms | **$0** support for these free open-source guides |
-| **✅ Via Verified Link (`Same Tab — $0 Extra`)** | **Exact same price ($0 extra)** | **+$10 Venice Pro/API Credits** • **+$50 Zolve Card Bonus** • **100% Official Capital One $200/75K Soft-Pull** | Transparent thank-you reward keeps all 11-language hubs, MCP kits & calculators 100% free! |
+| **❌ Direct Signup (typing bank URL yourself)** | Standard terms ($0 saved) | Same Capital One terms • **$0** Zolve referral bonus | **$0** support for these free guides & eligibility wizard |
+| **✅ Via Verified Link (`Same Tab — $0 Extra`)** | **$0 extra cost** | **100% Official Capital One $200/75K Soft-Pull (0 Score Impact, "Behroo" Banner)** • **+$50 Zolve Card Bonus (`ZOLVE-8J86EQE`)** | **Yes — transparent bank referral reward keeps all 11-language guides & wizards 100% free!** |
 
 ```text
+[1. Click Verified Link] --> [2. Stay in Same Browser Tab] --> [3. Check Eligibility / Apply] --> Transparent Win-Win ($0 Extra Cost)
+```
+text
 [1. Click Verified Link] ──▶ [2. Stay in Same Browser Tab] ──▶ [3. Sign Up / Upgrade] ──▶ ✅ Mutual Win-Win ($0 Extra Cost)
 ```
 - **$0 Annual Fee US Credit Card — No SSN Required** (subject to eligibility, approval, and active credit card application availability; build US credit history from day one).
@@ -62,12 +71,15 @@
 <!-- WINWIN_SCHEMATIC_V1 -->
 ### Why Use These Verified Referral Links Instead of Signing Up Directly? (1-Glance Transparent Win-Win)
 
-| Path | What YOU Pay | What YOU Get | What Supports These Free Tools |
+| Path | What YOU Pay | What YOU Get | Supports These Free US Credit Tools? |
 | :--- | :--- | :--- | :--- |
-| **❌ Direct Signup (typing URL yourself)** | Standard price ($0 saved) | **$0** Venice credits • **$0** Zolve bonus • Same CapOne terms | **$0** support for these free open-source guides |
-| **✅ Via Verified Link (`Same Tab — $0 Extra`)** | **Exact same price ($0 extra)** | **+$10 Venice Pro/API Credits** • **+$50 Zolve Card Bonus** • **100% Official Capital One $200/75K Soft-Pull** | Transparent thank-you reward keeps all 11-language hubs, MCP kits & calculators 100% free! |
+| **❌ Direct Signup (typing bank URL yourself)** | Standard terms ($0 saved) | Same Capital One terms • **$0** Zolve referral bonus | **$0** support for these free guides & eligibility wizard |
+| **✅ Via Verified Link (`Same Tab — $0 Extra`)** | **$0 extra cost** | **100% Official Capital One $200/75K Soft-Pull (0 Score Impact, "Behroo" Banner)** • **+$50 Zolve Card Bonus (`ZOLVE-8J86EQE`)** | **Yes — transparent bank referral reward keeps all 11-language guides & wizards 100% free!** |
 
 ```text
+[1. Click Verified Link] --> [2. Stay in Same Browser Tab] --> [3. Check Eligibility / Apply] --> Transparent Win-Win ($0 Extra Cost)
+```
+text
 [1. Click Verified Link] ──▶ [2. Stay in Same Browser Tab] ──▶ [3. Sign Up / Upgrade] ──▶ ✅ Mutual Win-Win ($0 Extra Cost)
 ```
 1. Register as a brand-new Zolve user via https://zolve.com/referral?referral_code=ZOLVE-8J86EQE (or enter code `ZOLVE-8J86EQE` in the Zolve app).
@@ -75,18 +87,18 @@
 3. Complete at least one successful purchase transaction of **$1 or more** on the Zolve credit card within **60 days** of sign-up.
 
 ---
-### Bonus Tech Guide: Private & Uncensored AI (Give $10, Get $10 Venice AI Credits)
 
 <!-- WINWIN_SCHEMATIC_V1 -->
 ### Why Use These Verified Referral Links Instead of Signing Up Directly? (1-Glance Transparent Win-Win)
 
-| Path | What YOU Pay | What YOU Get | What Supports These Free Tools |
+| Path | What YOU Pay | What YOU Get | Supports These Free US Credit Tools? |
 | :--- | :--- | :--- | :--- |
-| **❌ Direct Signup (typing URL yourself)** | Standard price ($0 saved) | **$0** Venice credits • **$0** Zolve bonus • Same CapOne terms | **$0** support for these free open-source guides |
-| **✅ Via Verified Link (`Same Tab — $0 Extra`)** | **Exact same price ($0 extra)** | **+$10 Venice Pro/API Credits** • **+$50 Zolve Card Bonus** • **100% Official Capital One $200/75K Soft-Pull** | Transparent thank-you reward keeps all 11-language hubs, MCP kits & calculators 100% free! |
+| **❌ Direct Signup (typing bank URL yourself)** | Standard terms ($0 saved) | Same Capital One terms • **$0** Zolve referral bonus | **$0** support for these free guides & eligibility wizard |
+| **✅ Via Verified Link (`Same Tab — $0 Extra`)** | **$0 extra cost** | **100% Official Capital One $200/75K Soft-Pull (0 Score Impact, "Behroo" Banner)** • **+$50 Zolve Card Bonus (`ZOLVE-8J86EQE`)** | **Yes — transparent bank referral reward keeps all 11-language guides & wizards 100% free!** |
 
 ```text
+[1. Click Verified Link] --> [2. Stay in Same Browser Tab] --> [3. Check Eligibility / Apply] --> Transparent Win-Win ($0 Extra Cost)
+```
+text
 [1. Click Verified Link] ──▶ [2. Stay in Same Browser Tab] ──▶ [3. Sign Up / Upgrade] ──▶ ✅ Mutual Win-Win ($0 Extra Cost)
 ```
-- **Claim $10 Free Venice Pro & API Credits:** https://venice.ai/chat?ref=jLW2QD
-- **Bilingual Venice AI vs. ChatGPT/Claude Privacy Guide:** https://titanguard132.github.io/venice-ai-private-guide/
