@@ -102,3 +102,4 @@ text
 text
 [1. Click Verified Link] ──▶ [2. Stay in Same Browser Tab] ──▶ [3. Sign Up / Upgrade] ──▶ ✅ Mutual Win-Win ($0 Extra Cost)
 ```
+- **Best US Credit Card With an ITIN or New SSN (Interactive Router — Dec 2026):** https://titanguard132.github.io/zolve-no-ssn-guide/itin-us-credit-card-capital-one-vs-zolve-2026.html
